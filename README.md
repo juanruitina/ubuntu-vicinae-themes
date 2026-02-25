@@ -1,6 +1,6 @@
 # Ubuntu themes for Vicinae
 
-Two themes for [Vicinae](https://github.com/vicinae/vicinae) inspired by the Ubuntu color palette.
+Light and dark themes for the [Vicinae](https://github.com/vicinaehq/vicinae) open source launcher, inspired by the Ubuntu color palette.
 
 Both themes use Ubuntu's signature orange (`#E95420`) as the accent color.
 
