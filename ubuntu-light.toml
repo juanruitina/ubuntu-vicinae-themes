@@ -1,0 +1,24 @@
+[meta]
+version = 1
+name = "Ubuntu Light"
+description = "A light theme for Vicinae inspired by the Ubuntu color palette"
+variant = "light"
+inherits = "vicinae-light"
+
+[colors.core]
+background = "#fafafa"
+foreground = "#2e3436"
+secondary_background = "#f0f0f0"
+border = "#d3d3d3"
+accent = "#e95420"
+
+[colors.accents]
+blue    = "#1c71d8"
+green   = "#26a269"
+red     = "#c01c28"
+yellow  = "#e5a50a"
+orange  = "#e95420"
+purple  = "#813d9c"
+magenta = "#a347ba"
+cyan    = "#0077c2"
+
